@@ -29,7 +29,7 @@ include __DIR__ . '/header.php';
           <input type="password" name="password" class="form-control form-control-lg" required autofocus>
           <button class="btn btn-primary btn-lg w-100 mt-3 btn-rounded">로그인</button>
         </form>
-        <p class="text-muted small mt-3 mb-0">기본 비밀번호: cu1234! · 운영 전 변경 권장</p>
+        <p class="text-muted small mt-3 mb-0">🗝️비번변경은 관리자에게 요청바랍니다.</p>
       </div>
     </div>
   </div>

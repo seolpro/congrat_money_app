@@ -15,4 +15,4 @@ const ORG_NAME = '이강숙전무';
 
 // 기본 비밀번호: cu1234!
 // 운영 전 반드시 변경하세요.
-const ADMIN_PASSWORD_HASH = '$2y$12$XB6doL.hr6B6HmrZJ54Xfuveis/jrrZYa4xlYyZfUZ/U0ViFO087K';
+const ADMIN_PASSWORD_HASH = '$2y$12$KbQBoTFAgNTfXR4EAqZJHufqL.8n9yz7zlJ58Bjw.oiIcT3k3Hu4W';
