@@ -1,0 +1,26 @@
+:root{--card-radius:22px;}
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at top left, rgba(59,130,246,.18), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(16,185,129,.16), transparent 34%),
+    linear-gradient(135deg,#f8fafc,#ffffff);
+  font-family:"Pretendard","Noto Sans KR",system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+}
+.app-card{border:0;border-radius:var(--card-radius);box-shadow:0 20px 50px rgba(15,23,42,.08);}
+.glass-nav{background:rgba(255,255,255,.80);backdrop-filter:blur(16px);border-bottom:1px solid rgba(148,163,184,.25);}
+.stat-card{border:0;border-radius:20px;box-shadow:0 12px 30px rgba(15,23,42,.07);}
+.badge-soft{background:#eef2ff;color:#3730a3;}
+.table thead th{color:#64748b;font-size:.86rem;white-space:nowrap;}
+.amount{font-variant-numeric:tabular-nums;font-weight:800;}
+.btn-rounded{border-radius:999px;}
+.form-control,.form-select{border-radius:14px;}
+.quick-card{text-decoration:none;color:inherit;display:block;transition:.15s transform,.15s box-shadow;}
+.quick-card:hover{transform:translateY(-2px);box-shadow:0 24px 60px rgba(15,23,42,.12);}
+.hero{
+  border-radius:28px;
+  padding:30px;
+  background:linear-gradient(135deg,#2563eb,#0f766e);
+  color:white;
+  box-shadow:0 20px 50px rgba(37,99,235,.20);
+}
